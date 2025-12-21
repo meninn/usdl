@@ -56,7 +56,7 @@ func run(ctx context.Context, log *logger.Logger) error {
 		}
 	}{
 		Version: conf.Version{
-			Build: tag,
+			Build: build,
 			Desc:  "CAP",
 		},
 	}
